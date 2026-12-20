@@ -32,3 +32,6 @@ compile.txt
 conftest.c
 conftest.err
 confdefs.h
+
+# Claude Code write artifacts
+**/.claude/.cc-writes/

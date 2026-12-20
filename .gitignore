@@ -36,6 +36,7 @@
 /.cgminer
 /.cisco
 /.clamav
+/.claude*
 /.cpan
 /.csp_ovftool*
 /.cups
